@@ -1,361 +1,323 @@
 {
   "id": "antiscam-cert",
-  "title": "互联网祛魅与防割韭菜指数",
-  "subtitle": "21道赛博防忽悠实测 · 测测你是铁公鸡免疫体还是大冤种预备役",
+  "title": "二次元祛魅与防割韭菜指数",
+  "subtitle": "21句极速实测 · 专治嘴硬，看看哪把镰刀最割得动你",
   "theme": "antiscam",
-  "badge": "防割必测 · 21题专业版",
-  "qrCaption": "长按扫码，测测你在网上有多容易交智商税",
+  "mode": "likert5",
+  "badge": "二刺猿防割 · 21题速刷版",
+  "qrCaption": "长按扫码，测测你会被哪把赛博镰刀精准收割",
   "dimensions": [
-    { "key": "wallet", "label": "捂紧钱包", "max": 100, "initial": 8 },
-    { "key": "drama", "label": "吃瓜免疫", "max": 100, "initial": 8 },
-    { "key": "fact", "label": "查证雷达", "max": 100, "initial": 8 },
-    { "key": "cynic", "label": "祛魅纯度", "max": 100, "initial": 8 },
-    { "key": "impulse", "label": "冲动剁手", "max": 100, "initial": 8 },
-    { "key": "sucker", "label": "冤种潜质", "max": 100, "initial": 8 }
+    { "key": "vtuber", "label": "管人孝心", "max": 100, "initial": 15 },
+    { "key": "cosmetic", "label": "颜控剁手", "max": 100, "initial": 15 },
+    { "key": "gacha", "label": "赌狗上头", "max": 100, "initial": 15 },
+    { "key": "melon", "label": "吃瓜站队", "max": 100, "initial": 15 },
+    { "key": "frugal", "label": "精明抠门", "max": 100, "initial": 15 },
+    { "key": "ojbk", "label": "关我屁事", "max": 100, "initial": 15 }
   ],
   "questions": [
     {
       "id": "q1",
-      "text": "刷到标题「彻底变天！普通人最后一次上车机会，再不学就被淘汰」的 AI 教程视频：",
-      "options": [
-        { "label": "连点都不点，进度条拉到最后大概率是卖 199 元垃圾录播课的，直接划走", "scores": { "wallet": 10, "cynic": 3 } },
-        { "label": "冷笑一声顺手点个「不感兴趣」，营销号每周让普通人被淘汰八百回", "scores": { "drama": 10, "cynic": 3 } },
-        { "label": "去 GitHub 或官方发布页搜一眼有没有真东西，没实锤一律当垃圾处理", "scores": { "fact": 10, "cynic": 3 } },
-        { "label": "一眼看穿焦虑贩卖剧本，真正赚钱的门道谁会花钱买流量教陌生人", "scores": { "cynic": 10, "wallet": 3 } }
-      ]
+      "text": "就算根本不认识这个主播，只要B站收藏集或装扮的图戳中审美，抽两发也不算亏。",
+      "agreeScores": { "cosmetic": 22, "gacha": 6, "frugal": -4 },
+      "disagreeScores": { "frugal": 5, "ojbk": 4 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q2",
-      "text": "直播间主播嘶吼「最后三秒！今天破价我赔钱补贴！家人们手慢无 321 上链接！」：",
-      "options": [
-        { "label": "先切去比价软件搜历史低价和同款代工厂，发现所谓破价还比平时贵五块", "scores": { "fact": 10, "wallet": 3 } },
-        { "label": "看猴戏一样看着他们演「运营算错价哭晕」，演得还没小区大爷砍价真实", "scores": { "cynic": 10, "wallet": 3 } },
-        { "label": "手指比脑子快，先抢了再说，大不了收货不满意退货（然后懒得退积灰）", "scores": { "impulse": 10, "sucker": 3 } },
-        { "label": "真信了主播在亏本贴钱宠粉，感动之余顺手多拍了两份支持一下", "scores": { "sucker": 10, "impulse": 3 } }
-      ]
+      "text": "平时花钱挺理智的，但轮到自己真喜欢的管人妹妹推舰长礼物，总觉得「她不一样」。",
+      "agreeScores": { "vtuber": 24, "cosmetic": 4, "frugal": -4 },
+      "disagreeScores": { "frugal": 5, "ojbk": 4 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q3",
-      "text": "热搜爆出「某顶流/大网红塌房」，全网瞬间站队互骂、小作文满天飞：",
-      "options": [
-        { "label": "关我屁事，他塌他的房，既不给我发钱也不影响我今晚吃啥，看都不想看", "scores": { "wallet": 10, "drama": 3 } },
-        { "label": "绝不下场对线，顶多搬个小板凳在前排看两边粉丝赛博斗蛐蛐顺便笑两声", "scores": { "drama": 10, "cynic": 3 } },
-        { "label": "立刻热血上头在评论区激情敲八百字站队，结果两天后反转惨遭光速打脸", "scores": { "impulse": 10, "sucker": 3 } },
-        { "label": "心疼自家哥哥/姐姐被资本做局，跟着大粉连夜去各平台控评反黑", "scores": { "sucker": 10, "drama": -3 } }
-      ]
+      "text": "游戏出了颜值拉满的皮肤或枪皮，哪怕这英雄/武器我不常玩，也想先买了放仓库欣赏。",
+      "agreeScores": { "cosmetic": 22, "frugal": -5 },
+      "disagreeScores": { "frugal": 5, "ojbk": 3 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q4",
-      "text": "某网红探店博主狂吹「本地人从小吃到大的宝藏苍蝇馆子，绝绝子香迷糊了」：",
-      "options": [
-        { "label": "滑过，凡是镜头猛推大特写、台词带「绝绝子」的，九成九是收了钱的广子", "scores": { "drama": 10, "cynic": 3 } },
-        { "label": "直接把这家店拉进避雷名单，网红扎堆推的店大概率既贵又难吃还得排队", "scores": { "cynic": 10, "wallet": 3 } },
-        { "label": "嘴馋瞬间上头，立刻收藏地址拉着朋友大老远打车去打卡，吃完含泪骂街", "scores": { "impulse": 10, "sucker": 3 } },
-        { "label": "觉得博主长得这么真诚肯定不会骗人，当场在视频左下角囤了三张双人券", "scores": { "sucker": 10, "impulse": 3 } }
-      ]
+      "text": "大促满减太绕？我的常规操作是先凑齐满减下单，付款后再把多余的凑单货直接退掉。",
+      "agreeScores": { "frugal": 22, "ojbk": 4 },
+      "disagreeScores": { "ojbk": 4, "cosmetic": 4 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q5",
-      "text": "群里突然转发一张模糊聊天截图，配文「内部重磅消息！XX 马上大暴雷，速转」：",
-      "options": [
-        { "label": "无视，只要没让我掏钱或影响银行卡余额，爱爆不爆", "scores": { "wallet": 10, "drama": 3 } },
-        { "label": "先看截图字体排版像不像生成器 P 的，再去官媒或公告核实，绝不传谣", "scores": { "fact": 10, "cynic": 3 } },
-        { "label": "看完心头一紧，还没核实就火速转发给爸妈和另外三个群提醒大家小心", "scores": { "impulse": 10, "sucker": 3 } },
-        { "label": "深信「无风不起浪」，顺着截图里留的神秘二维码加了「避险交流群」", "scores": { "sucker": 10, "fact": -3 } }
-      ]
+      "text": "新卡池刚开本想「就垫十发试试水」，结果经常垫着垫着就一路上头冲向大保底。",
+      "agreeScores": { "gacha": 24, "frugal": -5 },
+      "disagreeScores": { "frugal": 5, "ojbk": 3 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q6",
-      "text": "某小众圈子（粉圈/绘圈/二次元/潮玩）又爆出「出警挂人、立规矩、查成分」大战：",
-      "options": [
-        { "label": "远离是非圈子，喜欢作品就安静白嫖或理性消费，绝不花钱买气受", "scores": { "wallet": 10, "cynic": 3 } },
-        { "label": "坚持在圈子最边缘游荡，谁立规矩就看谁像小丑，绝不加入任何小团体", "scores": { "drama": 10, "cynic": 4 } },
-        { "label": "先翻完整时间线和原始聊天记录，发现多半是两边断章取义的幼稚小学生吵架", "scores": { "fact": 10, "drama": 3 } },
-        { "label": "彻底祛魅，任何圈子人一多就会自动演化出赛博居委会和割韭菜的头子", "scores": { "cynic": 10, "drama": 3 } }
-      ]
+      "text": "圈子里爆出「画师/主播/大V塌房挂人长文」，我习惯把完整时间线和反转全追完。",
+      "agreeScores": { "melon": 24, "ojbk": -6 },
+      "disagreeScores": { "ojbk": 10 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q7",
-      "text": "刷到「25岁靠副业月入十万，全靠这套底层逻辑，评论区扣 1 免费领资料」：",
-      "options": [
-        { "label": "见怪不怪直接刷走，他月入十万靠的就是卖这套教你怎么月入十万的课", "scores": { "drama": 10, "cynic": 3 } },
-        { "label": "点进主页看注册时间、IP 和过往视频，一秒识破批量起号的引流矩阵号", "scores": { "fact": 10, "cynic": 3 } },
-        { "label": "想着反正是免费领不吃亏，先扣个 1 加个微信看看再说，然后被私信轰炸", "scores": { "impulse": 10, "sucker": 3 } },
-        { "label": "瞬间陷入同龄人焦虑，心一横交了 2980 元进「精英陪跑训练营」", "scores": { "sucker": 10, "wallet": -3 } }
-      ]
+      "text": "看到喜欢的虚拟主播在直播间撒娇求续舰、或者差几单冲目标，我会心软顺手帮一把。",
+      "agreeScores": { "vtuber": 24, "frugal": -5 },
+      "disagreeScores": { "frugal": 5, "ojbk": 4 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q8",
-      "text": "某科技大厂或独立开发者高调宣传「跨时代颠覆性新产品，开启预售限量抢购」：",
-      "options": [
-        { "label": "当等等党，绝不做第一批花钱帮厂商测 Bug 的付费小白鼠", "scores": { "wallet": 10, "cynic": 3 } },
-        { "label": "不看官方 PPT 渲染图，死等靠谱硬核实测跑分和首批真机差评出炉再评估", "scores": { "fact": 10, "wallet": 3 } },
-        { "label": "对一切「重新定义」「遥遥领先」自动静音，东西好不好拆开看配置和价格就行", "scores": { "cynic": 10, "fact": 3 } },
-        { "label": "听完发布会情怀演讲热泪盈眶，哪怕用不上也要先交定金为信仰充值", "scores": { "sucker": 10, "impulse": 3 } }
-      ]
+      "text": "好看的表情包、头像框或动态装扮才几块到几十块，图个聊天爽根本不算交智商税。",
+      "agreeScores": { "cosmetic": 22, "frugal": -4 },
+      "disagreeScores": { "frugal": 5, "ojbk": 3 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q9",
-      "text": "大促购物节满屏「跨店满 300 减 50」「定金膨胀」「限时领神券」复杂规则：",
-      "options": [
-        { "label": "只买本来就要买的刚需，绝不为了凑满减多塞一堆用不上的垃圾凑单", "scores": { "wallet": 10, "cynic": 3 } },
-        { "label": "懒得研究平台那套奥数题，太绕干脆不买，立省百分百最舒服", "scores": { "drama": 10, "wallet": 3 } },
-        { "label": "看穿了先涨价再打折的套路，拿不准的直接看拼多多百亿补贴裸价对比", "scores": { "cynic": 10, "fact": 3 } },
-        { "label": "为了凑够最后 42 块钱满减，熬夜硬凑出一堆毫无用处的小玩意儿", "scores": { "impulse": 10, "wallet": -3 } }
-      ]
+      "text": "只要群里好几个人同时晒「一发入魂」欧气图，我手指就会开始发痒想跟着抽两下。",
+      "agreeScores": { "gacha": 24, "melon": 5 },
+      "disagreeScores": { "frugal": 4, "ojbk": 5 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q10",
-      "text": "视频看到一半，平时看着挺正经的 UP 主突然丝滑转场开始夸某款高价护眼仪/保健品：",
-      "options": [
-        { "label": "连按三下快进键直接跳过恰饭片段，他恰他的饭，我白嫖我的正片互不打扰", "scores": { "drama": 10, "wallet": 3 } },
-        { "label": "去电商平台一搜同款白牌价格只有三分之一，默默记下这 UP 接烂广的黑历史", "scores": { "fact": 10, "cynic": 3 } },
-        { "label": "对所有博主都保持零滤镜——再亲切的互联网老铁本质上也是奔着变现来的", "scores": { "cynic": 10, "wallet": 3 } },
-        { "label": "觉得「他平时这么实在，推的东西肯定好用」，顺手点进置顶链接下单了", "scores": { "sucker": 10, "impulse": 3 } }
-      ]
+      "text": "热搜上某顶流或大网红塌房撕逼，我内心毫无波澜，只想回一句「关我屁事」。",
+      "agreeScores": { "ojbk": 22, "frugal": 4, "melon": -6 },
+      "disagreeScores": { "melon": 14 },
+      "neutralScores": { "ojbk": 6 }
     },
     {
       "id": "q11",
-      "text": "某情感/玄学/算命博主分析你的星座、MBTI 或八字，字字精准戳中你心窝：",
-      "options": [
-        { "label": "免费看两句当电子瓜子嗑，一提到「付费详批 99 元」立刻秒退拉黑", "scores": { "wallet": 10, "cynic": 3 } },
-        { "label": "瞬间识别出巴纳姆效应，把星座名字遮掉套在全人类头上句句都准", "scores": { "fact": 10, "cynic": 3 } },
-        { "label": "顺手转发当个乐子调侃，压根不会拿赛博算命结果来指导自己的人生决定", "scores": { "cynic": 10, "drama": 3 } },
-        { "label": "越听越觉得邪门准，半夜脑子一热下单买了条「转运开光手串」", "scores": { "impulse": 10, "sucker": 3 } }
-      ]
+      "text": "理性上知道语音包、限定生贺礼溢价高，但一想到能支持喜欢的推就不觉得自己亏了。",
+      "agreeScores": { "vtuber": 24, "cosmetic": 6, "frugal": -4 },
+      "disagreeScores": { "frugal": 5, "ojbk": 4 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q12",
-      "text": "你非常喜欢的某位主播或创作者，突然在直播间委屈哭诉被网暴、求家人守护：",
-      "options": [
-        { "label": "绝不刷一分钱礼物安慰，你的情绪你消化，我的钱包我守护", "scores": { "wallet": 10, "cynic": 3 } },
-        { "label": "冷静关掉直播去打游戏，主播开播卖惨九成是为了提纯粉丝冲榜拉营收", "scores": { "drama": 10, "cynic": 3 } },
-        { "label": "清醒认识到观众和主播之间只有内容消费关系，不存在什么赛博真感情", "scores": { "cynic": 10, "wallet": 3 } },
-        { "label": "瞬间母爱/保护欲泛滥，咬咬牙刷了个大礼物发弹幕喊「别哭我们一直都在」", "scores": { "sucker": 10, "wallet": -3 } }
-      ]
+      "text": "本命角色出好看的谷子、立牌或联动周边，就算知道买回来只能落灰也想留一套收藏。",
+      "agreeScores": { "cosmetic": 22, "vtuber": 6, "frugal": -4 },
+      "disagreeScores": { "frugal": 5, "ojbk": 3 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q13",
-      "text": "朋友圈有人晒豪车方向盘、精修奢侈品和每日收款截图，暗示「带你轻资产翻身」：",
-      "options": [
-        { "label": "直接屏蔽朋友圈加免打扰，连多看一眼都觉得污染手机屏幕", "scores": { "drama": 10, "cynic": 3 } },
-        { "label": "拿图顺手一搜发现是某宝 5 块钱打包买的微商装逼素材库，笑出鹅叫", "scores": { "fact": 10, "cynic": 3 } },
-        { "label": "秒懂对方是把你当成了「轻资产」本身，真正闷声发财的绝不发朋友圈招商", "scores": { "cynic": 10, "wallet": 3 } },
-        { "label": "心痒痒私聊问了一句「哥这是做什么项目啊」，一脚踩进杀猪盘前奏", "scores": { "impulse": 10, "sucker": 3 } }
-      ]
+      "text": "碰到盲盒、一番赏或限定福袋，明知期望值很亏，还是觉得「万一我一发抽中隐藏款呢」。",
+      "agreeScores": { "gacha": 24, "cosmetic": 4, "frugal": -4 },
+      "disagreeScores": { "frugal": 5, "ojbk": 3 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q14",
-      "text": "手游或端游出了「绝版限定皮肤/抽卡累充活动」，群友都在疯狂晒一发入魂欧气图：",
-      "options": [
-        { "label": "死守月卡党或零氪底线，绝不因为别人晒欧就上头把真金白银砸进概率黑洞", "scores": { "wallet": 10, "cynic": 3 } },
-        { "label": "早就看穿晒欧的背后躺着九十九个沉船哑巴，数据电子纸片不值得倾家荡产", "scores": { "cynic": 10, "wallet": 3 } },
-        { "label": "心里痒得抓狂，默念「就抽一发十连试试水」，结果直接上头干到大保底", "scores": { "impulse": 10, "wallet": -3 } },
-        { "label": "坚信群友都在出货说明此刻爆率暗调高了，赶紧冲进去凑热闹结果惨遭保底歪光", "scores": { "sucker": 10, "impulse": 3 } }
-      ]
+      "text": "刷到评论区有人发极其离谱的引战暴论或造谣，我经常忍不住亲自下场打字反驳。",
+      "agreeScores": { "melon": 24, "ojbk": -6 },
+      "disagreeScores": { "ojbk": 10 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q15",
-      "text": "电商平台出现一家价格远低于市场价的「个人闲置 / 渠道尾货」数码显卡或外设：",
-      "options": [
-        { "label": "直接关掉，买硬件只认官方自营正经渠道，便宜那几百块不够后期扯皮费心", "scores": { "wallet": 10, "fact": 3 } },
-        { "label": "不贪小便宜不凑热闹，天上掉下来的显卡多半是刚从矿场退役的锻造老兵", "scores": { "drama": 10, "wallet": 3 } },
-        { "label": "查信用分、翻历史交易评价、核对序列号与发票，有一丝猫腻立刻扭头就走", "scores": { "fact": 10, "wallet": 3 } },
-        { "label": "觉得自己撞上了「女生自用九九新」漏网神价，生怕被抢火速直接付款", "scores": { "impulse": 10, "sucker": 3 } }
-      ]
+      "text": "买数码外设或日常物件前，我习惯先按差评排序、查历史低价，绝不头脑一热秒下单。",
+      "agreeScores": { "frugal": 22, "ojbk": 4 },
+      "disagreeScores": { "cosmetic": 6, "gacha": 6 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q16",
-      "text": "某个平时安静的群里突然出现匿名小号，发一条极其离谱的引战暴论挑衅所有人：",
-      "options": [
-        { "label": "懒得理会，跟网线另一头的钓鱼乐子人较真纯属白贴自己的时间和好心情", "scores": { "wallet": 10, "drama": 3 } },
-        { "label": "一眼认出低端钓鱼佬，发个「钩直饵咸」表情包继续聊自己的正事", "scores": { "drama": 10, "cynic": 3 } },
-        { "label": "顺手翻一下对方历史发言记录，确认是专门引战博关注的串子后直接无视", "scores": { "fact": 10, "drama": 3 } },
-        { "label": "气得手指发抖当场写三百字长文跟对方辩经，越吵越上头耽误一整个晚上", "scores": { "sucker": 10, "drama": -3 } }
-      ]
+      "text": "看到「普通人最后一次上车机会」「9.9元副业秘籍」这类焦虑视频，我连0.5秒都不会停。",
+      "agreeScores": { "frugal": 18, "ojbk": 12 },
+      "disagreeScores": { "melon": 10, "gacha": 6 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q17",
-      "text": "刷到某网红美食或奇葩小家电，评论区清一色「太好用了已回购三次」「救大命绝了」：",
-      "options": [
-        { "label": "直接按「最新」和「差评/追评」排序，一翻全是水军刷单和翻车实拍图", "scores": { "fact": 10, "wallet": 3 } },
-        { "label": "评论区夸得越整齐划一，越说明商家把预算全花在雇水军而不是产品上了", "scores": { "cynic": 10, "fact": 3 } },
-        { "label": "被满屏好评种草得心痒难耐，想着才几十块钱买了试试，买完用一次就吃灰", "scores": { "impulse": 10, "wallet": -3 } },
-        { "label": "看到这么多路人都说好，彻底放下戒心下单买了最贵的豪华顶配版", "scores": { "sucker": 10, "impulse": 3 } }
-      ]
+      "text": "喜欢的管人或创作者在直播间委屈诉苦、说最近压力很大，我会真心心疼并想刷点什么安慰。",
+      "agreeScores": { "vtuber": 24, "melon": 6, "frugal": -4 },
+      "disagreeScores": { "frugal": 4, "ojbk": 5 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q18",
-      "text": "刷到「每天只需十分钟，轻松搞定全栈开发/原画大师，零基础保送大厂」广告：",
-      "options": [
-        { "label": "直接划过，真有这捷径，开班的老师自己早就进大厂年薪百万了", "scores": { "wallet": 10, "cynic": 3 } },
-        { "label": "一眼看破「先学后付」实为分期网贷的深坑，专门拿捏急于求成的焦虑人群", "scores": { "cynic": 10, "fact": 3 } },
-        { "label": "想着先花 9.9 元买个体验课听听也无妨，结果进群被连环话术洗脑差点掏大钱", "scores": { "impulse": 10, "sucker": 3 } },
-        { "label": "被客服一句「现在报名立减三千还包内推」说动，差点签下分期合同", "scores": { "sucker": 10, "wallet": -3 } }
-      ]
+      "text": "某款好看的皮肤、装扮或外设标着「绝版不再返场」，哪怕现在用不上也怕以后后悔买不到。",
+      "agreeScores": { "gacha": 20, "cosmetic": 16, "frugal": -4 },
+      "disagreeScores": { "frugal": 5, "ojbk": 4 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q19",
-      "text": "你看到一篇情绪极度激昂的爆款长文，把某个群体骂得体无完肤、评论区一片叫好：",
-      "options": [
-        { "label": "直接划走，贩卖对立是最廉价的流量密码，绝不给这种垃圾账号贡献完播率", "scores": { "wallet": 10, "drama": 3 } },
-        { "label": "情绪毫无波动，甚至能冷静拆解出作者哪一段在故意拱火骗评论区互动", "scores": { "drama": 10, "cynic": 3 } },
-        { "label": "被文章写得怒火中烧，顺手点赞转发并留下一条极其激进的评论一起开骂", "scores": { "impulse": 10, "sucker": 3 } },
-        { "label": "深感作者是人间清醒正义化身，火速点关注并把对方往期情绪文全赞了一遍", "scores": { "sucker": 10, "drama": -3 } }
-      ]
+      "text": "哪怕当事人我一个都不认识，只要看到小圈子撕逼、约稿翻车、瓜田大战，我就爱围观看戏。",
+      "agreeScores": { "melon": 24, "ojbk": -6 },
+      "disagreeScores": { "ojbk": 10 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q20",
-      "text": "某 App 弹窗提示「连续包月首月仅 1 元，随时可取消！」或者「免费试用 7 天」：",
-      "options": [
-        { "label": "根本不贪那一块钱便宜，真需要就老老实实单月买，绝不给自动续费留后门", "scores": { "wallet": 10, "cynic": 3 } },
-        { "label": "看都不看直接点右上角小叉叉，连这种蚊子腿羊毛都懒得跟它斗智斗勇", "scores": { "drama": 10, "wallet": 3 } },
-        { "label": "如果真要薅，付完 1 块钱当场进支付设置把自动扣款关死，绝不拖到明天", "scores": { "fact": 10, "wallet": 4 } },
-        { "label": "爽快开通想着第六天记得取消，结果半年后查账单才发现被悄悄扣了一百多", "scores": { "sucker": 10, "wallet": -3 } }
-      ]
+      "text": "面对「首月1元自动续费」，我要么根本不薅，要么付完立刻进支付设置把自动扣款关死。",
+      "agreeScores": { "frugal": 20, "ojbk": 8 },
+      "disagreeScores": { "gacha": 6, "cosmetic": 6 },
+      "neutralScores": { "ojbk": 5 }
     },
     {
       "id": "q21",
-      "text": "在互联网冲浪这么多年，你现在最核心的防割心法是什么？",
-      "options": [
-        { "label": "不站队、不共情、不替陌生人操心，把互联网纯当大型免费乐子剧场看", "scores": { "drama": 10, "cynic": 3 } },
-        { "label": "一切信息先看利益相关方和一手出处，没有实锤证据的话一律打个对折听", "scores": { "fact": 10, "cynic": 3 } },
-        { "label": "对一切人设、光环、圈子彻底祛魅，凡是急着催你掏钱或表态的，必有猫腻", "scores": { "cynic": 10, "wallet": 3 } },
-        { "label": "道理其实都懂，但每次刷到心头好或限时折扣，手指还是经常不听脑子使唤", "scores": { "impulse": 10, "sucker": 3 } }
-      ]
+      "text": "不管是谁卖惨、谁塌房、谁出限定周边，我基本都保持「哦，行吧，关我屁事」的心态。",
+      "agreeScores": { "ojbk": 22, "frugal": 8, "vtuber": -6, "melon": -6 },
+      "disagreeScores": { "vtuber": 10, "melon": 10 },
+      "neutralScores": { "ojbk": 8 }
     }
   ],
   "results": [
     {
-      "id": "res-overflow-wallet",
-      "title": "铁公鸡级赛博免疫体 · 资本绝缘王",
-      "stamp": "一毛不拔",
-      "grade": "SSS",
-      "riskScore": 4,
-      "summary": "你的「捂紧钱包」数值已直接捅穿雷达外框！营销号、带货主播、付费焦虑课和氪金池子在你面前统统像在对着一块花岗岩唱戏——任凭他们把嘴皮子磨出火星，想从你兜里抠走一块多余的智商税比登天还难。资本家遇到你，连夜都得改行。",
-      "highlights": ["321上链接绝缘体", "先涨后降一眼识破", "消费主义终极噩梦"],
-      "extraTitle": "防诈中心授勋词",
-      "extraContent": "你已经进化为互联网消费免疫完全体，建议把这套「立省百分百」心法做成防骗传单发给身边老被割的朋友。"
-    ,"match": { "type": "dimensionRange", "dimension": "wallet", "min": 105, "max": 200 }
-    },
-    {
-      "id": "res-overflow-cynic",
-      "title": "边缘游荡冷酷乐子人 · 祛魅大帝",
-      "stamp": "万物祛魅",
-      "grade": "SSS",
-      "riskScore": 6,
-      "summary": "你的「祛魅纯度」已经爆表发光！什么顶流人设、圈子权威、科技大饼、赛博情怀，在你眼里全都是明码标价的流量剧本。你永远游荡在各种圈子的最外围，吃最实在的瓜、用最好用的工具、笑最离谱的戏，谁也别想拿情绪绑架你分毫。",
-      "highlights": ["零滤镜透视大师", "圈子规矩破坏者", "顶级赛博清醒乐子人"],
-      "extraTitle": "防诈局评语",
-      "extraContent": "你这双看透互联网底裤的钛合金狗眼太稳了，唯一风险大概是看什么都觉得像草台班子，容易少了一点上当的单纯快乐。"
-    ,"match": { "type": "dimensionRange", "dimension": "cynic", "min": 105, "max": 200 }
-    },
-    {
-      "id": "res-overflow-impulse",
-      "title": "直播间头号财神爷 · 321秒空手速王",
-      "stamp": "手快过脑",
+      "id": "res-overflow-vtuber",
+      "title": "「她不一样」震声孝子 · 舰长提款机",
+      "stamp": "孝心破表",
       "grade": "D-",
-      "riskScore": 92,
-      "summary": "警报拉响！你的「冲动剁手」指数已经炸穿外框！其实很多套路你冷静下来全懂，坏就坏在面对「限量」「最后三秒」「凑满减」「抽一发试试」时，你的大拇指自带独立意识——等脑子反应过来，快递都已经在路上了。",
-      "highlights": ["购物车长期超载", "凑单满减重度受害者", "家中吃灰小物收藏家"],
-      "extraTitle": "紧急止血暗号",
-      "extraContent": "以后凡是超过 50 块的非刚需，一律先丢购物车强制冷静 48 小时！两天后你再回头看，八成会庆幸自己没买这坨电子垃圾。"
-    ,"match": { "type": "dimensionRange", "dimension": "impulse", "min": 105, "max": 200 }
+      "riskScore": 91,
+      "summary": "你的「管人孝心」已经直接捅穿雷达外框！面对微商卖课、直播带货和焦虑广告你冷酷得像块铁板，唯独遇到可爱的管人妹妹眨巴两下眼睛，你的理智瞬间清零、嘴里震声喊着「她不一样」就丝滑按下了续舰。你不是被骗了，你是心甘情愿给皮套递钱包。",
+      "highlights": ["面对可爱管人防御力归零", "她不一样经典语录践行者", "大航海冲榜头号慈善家"],
+      "extraTitle": "防诈中心醒酒汤",
+      "extraContent": "打赏前先默念三遍：「她下播数米的样子比在直播间喊哥哥精神多了。」花钱图个乐子没毛病，守住每月娱乐红线别透支饭钱就行！"
+    ,"match": { "type": "dimensionRange", "dimension": "vtuber", "min": 105, "max": 300 }
     },
     {
-      "id": "res-overflow-sucker",
-      "title": "赛博顶级大冤种 · 智商税慈善大使",
-      "stamp": "急需反诈",
-      "grade": "F",
-      "riskScore": 98,
-      "summary": "快把钱包交出来让朋友代管吧！你的「冤种潜质」直接捅破了防诈局的警戒线！主播一哭你心软、热搜一吵你站队、焦虑课一喊你掏钱、自动续费扣半年你才发现。你不是傻，你是太把互联网上那些戏精当真人处了。",
-      "highlights": ["卖惨话术精准受众", "自动续费年度VIP", "全网营销号最爱的家人"],
-      "extraTitle": "强制防割处方",
-      "extraContent": "立刻去翻一遍微信和支付宝的「扣费服务」把无用自动续费全关了！记住铁律：网上凡是催你立刻掏钱、立刻站队的，十有八九都在惦记你兜里那俩钢镚。"
-    ,"match": { "type": "dimensionRange", "dimension": "sucker", "min": 102, "max": 200 }
+      "id": "res-overflow-cosmetic",
+      "title": "电子皮肤与装扮永久股东 · 颜控提款机",
+      "stamp": "好看就剁",
+      "grade": "C-",
+      "riskScore": 84,
+      "summary": "你的「颜控剁手」数值已经爆表发光！什么大促套路、养生智商税根本割不到你一根汗毛，真正能把你钱包掏空的只有画师的笔——B站收藏集、动态装扮、聊天表情包、好看的枪皮皮肤，哪怕不认识主播、不玩那英雄，只要图够好看，你的手就已经替脑子付完款了。",
+      "highlights": ["不认识主播但图好看照抽不误", "电子衣柜长期爆仓", "画师与皮肤策划最爱的衣食父母"],
+      "extraTitle": "钱包止血暗号",
+      "extraContent": "下次面对收藏集和绝版皮肤准备剁手时，先点开你已经积灰的旧皮肤仓库看十秒——如果看完还想买，那说明是真爱，冲吧！"
+    ,"match": { "type": "dimensionRange", "dimension": "cosmetic", "min": 105, "max": 300 }
     },
     {
-      "id": "res-top-wallet",
-      "title": "务实守财奴 · 消费冷静大师",
+      "id": "res-overflow-gacha",
+      "title": "就垫十发赌狗战神 · 保底定海神针",
+      "stamp": "上头狂赌",
+      "grade": "D",
+      "riskScore": 94,
+      "summary": "警报拉响！你的「赌狗上头」已经炸穿雷达外框！「就垫十发试试水」「群友都出货了现在肯定爆率高」「万一隐藏款就在下一个盒子里」——这三句堪称你人生最高频的赛博自我催眠，结果十次里有九次都是含泪吃满大保底再对着抽卡记录沉默。",
+      "highlights": ["垫池子必定翻车受害者", "群友晒欧精准破防体质", "绝版限定焦虑重度患者"],
+      "extraTitle": "紧急止损处方",
+      "extraContent": "永远记住：群里晒欧的背后躺着九十九个沉船哑巴。想抽卡前先把手机放桌上深呼吸五秒，真想买直接去二手平台明码标价吃现比硬赌省一半！"
+    ,"match": { "type": "dimensionRange", "dimension": "gacha", "min": 105, "max": 300 }
+    },
+    {
+      "id": "res-overflow-ojbk",
+      "title": "真·关我屁事仙人 · OJBK 绝对领域",
+      "stamp": "万物免疫",
+      "grade": "SSS",
+      "riskScore": 3,
+      "summary": "医生和镰刀看完你的报告同时陷入了沉默——你的「关我屁事」指数已经捅破大气层！不管是管人卖惨、圈子撕逼、绝版皮肤还是热搜塌房，到你面前统统只配得到一个淡淡的「哦」。谁也别想从你兜里骗走一毛钱，更别想从你脑子里骗走一秒钟情绪。",
+      "highlights": ["OJBK佛系顶级免疫体", "赛博情绪零消耗大师", "一切镰刀与流量剧本天敌"],
+      "extraTitle": "防诈局授勋词",
+      "extraContent": "你已经修炼成互联网冲浪的终极形态，全网营销号和资本家看到你这种油盐不进的活佛都得连夜改行。"
+    ,"match": { "type": "dimensionRange", "dimension": "ojbk", "min": 105, "max": 300 }
+    },
+    {
+      "id": "res-overflow-frugal",
+      "title": "凑满减秒退货宗师 · 铁公鸡免疫王",
+      "stamp": "反薅资本",
+      "grade": "SSS",
+      "riskScore": 5,
+      "summary": "你的「精明抠门」已经破框点亮红标！平台费尽心机设计的满减奥数题，被你一手「凑完单秒退多余货」反杀得明明白白；首月一块钱自动续费刚付完就被你反手掐断。想割你韭菜？你没把平台羊毛薅秃就已经算给资本家留面子了。",
+      "highlights": ["满减退货战术大师", "自动续费零存活率", "差评溯源比价狂魔"],
+      "extraTitle": "防诈局评语",
+      "extraContent": "你这防线比金库门还厚实，顺手把你的凑单退货心法和比价技巧教教旁边那位老被管人妹妹骗钱的群友吧！"
+    ,"match": { "type": "dimensionRange", "dimension": "frugal", "min": 105, "max": 300 }
+    },
+    {
+      "id": "res-overflow-melon",
+      "title": "赛博瓜田常驻巡逻员 · 吃瓜战神",
+      "stamp": "瓜田老祖",
+      "grade": "B-",
+      "riskScore": 62,
+      "summary": "你的「吃瓜站队」已经直接冲出六边形！钱你可以不花，但瓜你一口都不能落——从画师挂人小作文到圈子深夜反转大戏，哪儿有硝烟哪儿就有你前排嗑瓜子的身影，偶尔甚至手痒亲自下场跟陌生人激情对线三百回合。",
+      "highlights": ["全网时间线整理大师", "深夜追反转熬夜冠军", "容易被钓鱼言论拉高转速"],
+      "extraTitle": "冲浪降压建议",
+      "extraContent": "瓜可以免费看，但千万别替素未谋面的网友真动气、更别急着站队！让子弹多飞两天，保准省下不少打脸和掉头发的功夫。"
+    ,"match": { "type": "dimensionRange", "dimension": "melon", "min": 105, "max": 300 }
+    },
+    {
+      "id": "res-top-vtuber",
+      "title": "嘴硬心软推活支持者",
+      "stamp": "为爱发电",
+      "grade": "B",
+      "riskScore": 68,
+      "summary": "大是大非面前你还算人间清醒，普通网红带货根本骗不到你，但唯独对合眼缘的管人妹妹或小众创作者心软。你很清楚周边和礼物都有溢价，只是觉得「千金难买我乐意」，属于心里门儿清但照样买单的体面单推人。",
+      "highlights": ["只认自己喜欢的推", "嘴上嫌贵身体诚实", "情绪价值精准消费派"],
+      "extraTitle": "防坑提示",
+      "extraContent": "开心消费完全没问题，记得给自己设个「单推月度零花钱上限」，绝不为冲榜和画大饼临时破戒就稳得很。"
+    ,"match": { "type": "topDimension", "dimension": "vtuber" }
+    },
+    {
+      "id": "res-top-cosmetic",
+      "title": "高审美电子皮肤收藏家",
+      "stamp": "颜值即正义",
+      "grade": "B+",
+      "riskScore": 58,
+      "summary": "你对乱七八糟的智商税天然免疫，唯一软肋就是「好看」。不管是 B 站装扮、表情包、游戏枪皮还是精致谷子，只要画风精准戳中XP，几十块的小钱你眉头都不皱一下，堪称赛博世界最纯粹的视觉动物。",
+      "highlights": ["小额颜值消费常客", "装扮表情包收集癖", "不求实用只求顺眼"],
+      "extraTitle": "理智小贴士",
+      "extraContent": "几十块一次看着不痛不痒，年底一拉账单往往能买块中高端显卡了——买前问一句「三个月后我还会换上它吗」能省一半！"
+    ,"match": { "type": "topDimension", "dimension": "cosmetic" }
+    },
+    {
+      "id": "res-top-gacha",
+      "title": "间歇性手痒玄学抽卡人",
+      "stamp": "手痒预警",
+      "grade": "C+",
+      "riskScore": 74,
+      "summary": "平时日子过得挺精打细算，偏偏一遇到概率池、盲盒和「绝版限定」就容易触发赌徒幻觉。最常发生的事就是本来只打算随手试两发，结果沉没成本越滚越大，最后咬牙干到保底才甘心。",
+      "highlights": ["轻度限定焦虑症", "易受群友欧气传染", "经常为沉没成本加码"],
+      "extraTitle": "防上头秘籍",
+      "extraContent": "抽卡前先把保底最坏成本换算成几顿硬菜，如果觉得不值，立刻关掉抽卡界面去干饭最管用。"
+    ,"match": { "type": "topDimension", "dimension": "gacha" }
+    },
+    {
+      "id": "res-top-melon",
+      "title": "前排嗑瓜子围观乐子人",
+      "stamp": "爱看热闹",
+      "grade": "A-",
+      "riskScore": 35,
+      "summary": "钱包捂得还算严实，主要把互联网当免费大型连续剧剧场看。各大圈子的挂人小作文、翻车公关和抽象对线都是你的下饭榨菜，偶尔也会忍不住发表两句锐评，但基本不会为了吃瓜真往里搭钱。",
+      "highlights": ["免费电子瓜子爱好者", "圈子热点雷达灵敏", "看戏为主掏钱免谈"],
+      "extraTitle": "冲浪评语",
+      "extraContent": "把吃瓜控制在消遣层面挺好，记住绝不帮陌生人冲锋站队、绝不买瓜主带的货，就能永远稳坐钓鱼台。"
+    ,"match": { "type": "topDimension", "dimension": "melon" }
+    },
+    {
+      "id": "res-top-frugal",
+      "title": "清醒务实比价老手",
       "stamp": "钱包稳健",
       "grade": "S+",
       "riskScore": 14,
-      "summary": "你的每一分钱都花在刀刃上。不管是大促奥数题、网红溢价店还是主播花式催单，都很难撬动你的支付密码。你只买真正用得上、渠道靠谱的硬货，堪称当代互联网极难被割的务实派标杆。",
-      "highlights": ["拒绝无谓品牌溢价", "只认靠谱官方渠道", "立省百分百践行者"],
-      "extraTitle": "防坑认证",
-      "extraContent": "钱包防线稳如泰山，继续保持这种「不见兔子不撒鹰」的消费节奏，能省下不少拿去换真香大件的预算。"
-    ,"match": { "type": "topDimension", "dimension": "wallet" }
+      "summary": "你把每一分钱的性价比都算得明明白白：买前查差评对历史价、满减该退就退、自动续费绝不过夜。不管是平台套路还是网红吹嘘，想从你手里骗走冤枉钱难度堪比登天，是群里最靠谱的避雷军师。",
+      "highlights": ["拒绝无谓品牌溢价", "差评追评优先阅读者", "反套路实战派"],
+      "extraTitle": "鉴证认证",
+      "extraContent": "钱包防御力拉满！省下来的冤枉钱拿去升级真正每天都在用的硬装备，爽度翻倍。"
+    ,"match": { "type": "topDimension", "dimension": "frugal" }
     },
     {
-      "id": "res-top-drama",
-      "title": "热搜前排嗑瓜子冷眼专员",
+      "id": "res-top-ojbk",
+      "title": "边缘游荡冷眼免疫体",
       "stamp": "情绪稳定",
       "grade": "S",
-      "riskScore": 18,
-      "summary": "互联网每天都在地震，而你稳坐钓鱼台。塌房、引战、粉圈撕逼、情绪挑唆在你面前连一格血压都掀不起来——你绝不替素未谋面的陌生人耗费情绪，偶尔凑过去看两眼也纯粹是为了图一乐。",
-      "highlights": ["钓鱼言论零上钩", "拒绝网络对线内耗", "专业赛博吃瓜群众"],
-      "extraTitle": "冲浪评语",
-      "extraContent": "你的精神护盾非常厚实，只要顺手再盯紧大促凑单和隐藏自动续费，基本就是全网无死角选手了。"
-    ,"match": { "type": "topDimension", "dimension": "drama" }
-    },
-    {
-      "id": "res-top-fact",
-      "title": "赛博人肉辟谣机 · 溯源狂魔",
-      "stamp": "实锤至上",
-      "grade": "S+",
-      "riskScore": 12,
-      "summary": "想拿 P 图聊天记录、断章取义的营销号和刷单好评忽悠你？门都没有！你天生自带「先看差评、先查一手源、先对历史价」的硬核查证肌肉记忆，是群聊里最值得信赖的赛博排雷兵。",
-      "highlights": ["差评追评优先阅读者", "一手源头检索专精", "虚假宣传天敌"],
-      "extraTitle": "防诈局嘉奖",
-      "extraContent": "保持这份拿证据说话的习惯，别说割你韭菜了，连营销号标题党到你这儿都骗不到一个点击量。"
-    ,"match": { "type": "topDimension", "dimension": "fact" }
-    },
-    {
-      "id": "res-top-cynic",
-      "title": "人间清醒毒舌观察家",
-      "stamp": "看破不说破",
-      "grade": "S",
-      "riskScore": 15,
-      "summary": "你对互联网商业变现那一套底层逻辑门儿清：知道免费领资料背后是卖课、知道探店满屏夸背后是商单、知道人设翻车是迟早的事。你带着一点恰到好处的毒舌和疏离感冲浪，既享受了便利又不被流量反噬。",
-      "highlights": ["商业剧本一眼看穿", "极高审美与判断力", "自带反鸡汤滤网"],
-      "extraTitle": "鉴证结语",
-      "extraContent": "看透套路但依然能从好作品和实用工具里找到乐子，这是互联网冲浪最高级的境界。"
-    ,"match": { "type": "topDimension", "dimension": "cynic" }
-    },
-    {
-      "id": "res-top-impulse",
-      "title": "间歇性上头剁手预备役",
-      "stamp": "偶尔破防",
-      "grade": "C+",
-      "riskScore": 74,
-      "summary": "大是大非面前你还算清醒，不会轻易掉进大额诈骗坑，但架不住对「限时优惠、小额种草、抽卡试水、网红小吃」防御力偏低。单个看着都没多少钱，月底一看账单才惊觉全是小刀拉肉凑出来的冤枉钱。",
-      "highlights": ["小额智商税常客", "种草视频高危人群", "买完就后悔专业户"],
-      "extraTitle": "防剁手建议",
-      "extraContent": "卸载或关闭多余的直播推送，把「看着挺划算」替换成「我不买是不是也能活」，一个月能多攒出一顿硬菜钱。"
-    ,"match": { "type": "topDimension", "dimension": "impulse" }
-    },
-    {
-      "id": "res-top-sucker",
-      "title": "善良易共情大冤种潜力股",
-      "stamp": "防线偏弱",
-      "grade": "C-",
-      "riskScore": 81,
-      "summary": "你心眼太实在、共情能力又太强，特别容易被焦虑营销、真诚滤镜和情绪小作文带偏节奏。哪怕明知网上套路深，碰上会演戏的博主或包装精美的焦虑课，还是容易一时心软交点「学费」。",
-      "highlights": ["容易相信真诚人设", "情绪文案高敏体质", "常为别人的流量买单"],
-      "extraTitle": "升级防甲指南",
-      "extraContent": "下次心里一热准备掏钱或站队前，先默念三遍：「他在赚我的钱/流量，我跟他不熟。」保准立刻降温。"
-    ,"match": { "type": "topDimension", "dimension": "sucker" }
+      "riskScore": 16,
+      "summary": "你自带一层厚实的「跟我没关系」结界：圈子再吵你不掺和、主播再卖力你不冲动、大促再花哨你按需买单。你把互联网工具和娱乐分得清清楚楚，既享受了冲浪便利，又不被任何流量情绪反噬。",
+      "highlights": ["低欲望高清醒人类", "拒绝赛博情绪绑架", "边缘观望大师"],
+      "extraTitle": "冲浪结语",
+      "extraContent": "这才是网上冲浪最舒服的姿态——少操闲心、少交学费，只为真正让自己爽的东西买单。"
+    ,"match": { "type": "topDimension", "dimension": "ojbk" }
     },
     {
       "id": "res-fallback",
-      "title": "半清醒实用主义冲浪老手",
+      "title": "半清醒实用主义冲浪人类",
       "stamp": "稳中带皮",
       "grade": "A",
-      "riskScore": 36,
-      "summary": "你属于典型的成熟冲浪人类——大坑一眼能绕开，偶尔心甘情愿花点小钱买个情绪价值或图个乐子，心里跟明镜似的。既不至于被割得血本无归，也不至于活得像防贼一样累，分寸感拿捏得刚好。",
-      "highlights": ["大坑免疫小坑随缘", "理性与乐子兼顾", "标准健康冲浪样本"],
-      "extraTitle": "防诈局评语",
-      "extraContent": "花钱买开心只要心里有数就不算被割，守住大额消费和自动续费两条底线就稳得很。"
+      "riskScore": 32,
+      "summary": "大坑一眼就能识破，平时也挺务实，偶尔碰到特别顺眼的皮肤、装扮或喜欢的推也会心甘情愿交点快乐税。你很清楚自己在花什么钱、图什么乐子，既不至于当大冤种，也不至于活得像防贼一样紧绷。",
+      "highlights": ["大坑免疫小坑随缘", "理性与热爱平衡得刚好", "健康冲浪样本"],
+      "extraTitle": "鉴证结语",
+      "extraContent": "花小钱买开心只要心里有数就不算被割，守住大额消费和自动续费两条底线就稳得很。"
     ,"match": { "type": "fallback" }
     }
   ]

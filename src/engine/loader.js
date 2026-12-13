@@ -28,10 +28,11 @@ function normalizeQuiz(quiz) {
 
   return {
     id: String(quiz.id || 'antiscam-cert'),
-    title: String(quiz.title || '互联网祛魅与防割韭菜指数'),
+    title: String(quiz.title || '二次元祛魅与防割韭菜指数'),
     subtitle: String(quiz.subtitle || ''),
-    badge: String(quiz.badge || '防割必测'),
-    qrCaption: String(quiz.qrCaption || '扫码测测你是人间清醒还是大冤种'),
+    mode: String(quiz.mode || ''),
+    badge: String(quiz.badge || '二刺猿防割 · 21题速刷版'),
+    qrCaption: String(quiz.qrCaption || '长按扫码，测测你会被哪把赛博镰刀精准收割'),
     dimensions,
     questions: Array.isArray(quiz.questions) ? quiz.questions : [],
     results: Array.isArray(quiz.results) ? quiz.results : []
